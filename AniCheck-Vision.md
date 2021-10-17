@@ -1,1 +1,3 @@
-TBA
+## Background
+
+Nowadays, one of the serious problems the animation creator is the illegal viewing of anime. AniCheck is a website that supports and wants to help these creators. We want to give the copyright source of anime to the user who wants to support the anime creator but they don't know how can they find the copyright source. We collect from many sources to inform the users where can they watch the copyright source that they are interested in. We build this web application for everyone who realizes the copyright source of anime. 
