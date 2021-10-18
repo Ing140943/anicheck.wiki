@@ -2,6 +2,7 @@
 
 ## This is a web application for those who love watching anime!
 Our related document is in the link below.           
+[Project Proposal](https://docs.google.com/document/d/1nrYBLqWruqFDFAUSkUqMP4XBJg4HpXNxfE10M-Lm_kM/edit?usp=sharing)                   
 [[AniCheck Vision]]             
 [[AniCheck Requirements]]
 
