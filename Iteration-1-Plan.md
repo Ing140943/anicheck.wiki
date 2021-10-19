@@ -10,4 +10,3 @@ In the first iteration, our goal is to show the list of anime on the AniCheck ho
 1. The web visitor can see the list of anime on the main home page.
 2. The web visitor can see the copyright source of anime on the main home page.
 3. The web application can deploy on the webserver.
-4. Some useful APIs for use in this project.
