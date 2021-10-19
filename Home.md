@@ -8,4 +8,5 @@ Our related document is in the link below.
 
 ### Iterstion Plans
 
+* [[Preparing Step]]
 * [[Iteration 1 Plan]]
