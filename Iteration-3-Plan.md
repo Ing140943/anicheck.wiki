@@ -8,5 +8,5 @@ In the third iteration, our goal is to enable our web application to use the aut
 
 ## Acceptance Criteria 
 1. Users can create their account.
-2.Web application works correctly in authentication process.
+2. Web application works correctly in authentication process.
 3. User can customize their profile.
