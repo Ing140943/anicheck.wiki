@@ -14,4 +14,4 @@ Our related document is in the link below.
 
 ### Code Review
 
-You can see the code review in this [document](https://docs.google.com/document/d/1e5hhrYG388QcJpXSdIX3Fqex5OlmD55aTokiggVOSQ4/edit?usp=sharing)
+You can see the code review in this [document.](https://docs.google.com/document/d/1e5hhrYG388QcJpXSdIX3Fqex5OlmD55aTokiggVOSQ4/edit?usp=sharing)
