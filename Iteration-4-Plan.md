@@ -1,6 +1,6 @@
 ## Goal 
 
-In the fourth iteration, we want to be able to add reviewing tools to our web application so that users can review any anime they like, write spoiler messages for our online application, and add their favorite anime to their list. 
+In the fourth iteration, we want to be able to add reviewing tools to our web application so that users can review any anime they like, write spoiler messages for our web application, and add their favorite anime to their list. 
 
 ## Iteration features 
 * Web application that can make a random anime selection for the users.
