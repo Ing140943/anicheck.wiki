@@ -6,6 +6,7 @@ Our related document is in the link below.
 * [[AniCheck Vision]]             
 * [[AniCheck Requirements]]          
 * [[Preparing Step]]
+* [[Instruction for Installation Application]]
 ### Iterstion Plans
 
 * [[Iteration 1 Plan]]
