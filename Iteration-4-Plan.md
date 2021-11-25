@@ -4,7 +4,6 @@ In the fourth iteration, we want to be able to add reviewing tools to our web ap
 
 ## Iteration features 
 * Web application that can make a random anime selection for the users.
-* Web application that can make a random anime selection for the users.
 * Any Japanese anime can be reviewed by users. 
 
 ## Acceptance Criteria 
