@@ -7,7 +7,7 @@ Our related document is in the link below.
 * [[AniCheck Requirements]]          
 * [[Preparing Step]]
 * [[Instruction for Installation Application]]
-### Iterstion Plans
+### Iteration Plans
 
 * [[Iteration 1 Plan]]
 * [[Iteration 2 Plan]]
