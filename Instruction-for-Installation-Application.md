@@ -98,11 +98,11 @@ Before perform commands below, please navigate to the directory that you want to
 ### 7. Running migrations
 * #### Windows
 ```
-	python manage.py migrate
+	python manage.py migrate --run-syncdb
 ```
 * #### Linux/MacOS
 ```
-	python3 manage.py migrate
+	python3 manage.py migrate --run-syncdb
 ```
 ### 8. Import data from file `users.json` to initiate initial user accounts.
 
